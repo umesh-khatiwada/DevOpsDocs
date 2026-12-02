@@ -37,6 +37,7 @@ nav:
     - KAgent: AgenticAI/kagent.md
     - Agent Gateway: AgenticAI/agent-gateway.md
     - CAI cybersecurity agent: AgenticAI/cai-cybersecurity-agent.md
+    - Spec Kit: AgenticAI/spec-kit.md
   - About: about.md
 
 theme:
